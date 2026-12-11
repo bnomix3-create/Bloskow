@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tu biblioteca de prompts — Bloskow AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<meta name="description" content="Un pack de prompts ordenados en 16 áreas para copiar, pegar y usar en ChatGPT, Gemini, Claude o la IA que prefieras.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><span class="logo-mark"></span>bloskow&nbsp;ai</a>
+    <div class="navright">
+      <div class="navlinks">
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="work.html" data-i18n="nav.work">Work</a>
+        <a href="ai-models.html" class="nav-hot" data-i18n="nav.aimodels">Modelos IA</a>
+        <a href="prompts.html" data-i18n="nav.prompts">Free Prompts</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="shop.html" data-i18n="nav.shop">Shop</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <span id="lang-en" class="active" onclick="setLang('en')">EN</span>
+        <span id="lang-es" onclick="setLang('es')">ES</span>
+      </div>
+    </div>
+  </div>
+</nav>
+<header class="hero subpage">
+  <div class="wrap">
+    <div class="eyebrow">pack de prompts · acceso</div>
+    <h1>Tu biblioteca <em>de prompts.</em></h1>
+    <p class="hero-sub">Elegí una categoría o buscá por palabra clave. Copiá el prompt, pegalo en tu IA y reemplazá lo que está entre [corchetes] con tus datos.</p>
+  </div>
+</header>
+<div class="scan"></div>
+<section id="biblioteca" style="padding-top:48px;">
+  <div class="wrap">
+    <div class="mb-tools">
+      <input id="mb-q" class="mb-search" type="search" placeholder="Buscar: email, CV, presupuesto, SEO…" aria-label="Buscar prompts" autocomplete="off">
+      <span id="mb-count" class="section-tag"></span>
+    </div>
+    <div class="mb-chips" id="mb-chips"></div>
+    <div class="promptgrid" id="mb-grid"></div>
+    <p class="mb-note">Los prompts de finanzas, salud y astrología son orientativos y no reemplazan el consejo de un profesional.</p>
+  </div>
+</section>
+<div class="scan"></div>
+<footer id="contact">
+  <div class="wrap">
+    <div class="footgrid">
+      <div class="logo"><span class="logo-mark"></span>bloskow&nbsp;ai</div>
+      <div class="footlinks">
+        <a href="https://www.tiktok.com/@bloskow.ai" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@BloskowAI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://ko-fi.com/bloskowai" target="_blank" rel="noopener">Ko-fi</a>
+        <a href="mailto:hola@bloskow.com">Email</a>
+        <a href="https://wa.me/5493884077051?text=Hola%2C%20vi%20tu%20portfolio%20y%20quiero%20consultarte%20por%20un%20proyecto" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="foot-note" data-i18n="footer.note">© 2026 bloskow ai — design &amp; artificial intelligence</div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+<script src="assets/prompts-pack.js"></script>
+<script src="assets/miembros.js"></script>
+</body>
+</html>

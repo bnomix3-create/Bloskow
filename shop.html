@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Bloskow AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<meta name="description" content="Prompt packs y recursos de IA a la venta, checkout vía Ko-fi.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shop — Bloskow AI">
+<meta property="og:description" content="Prompt packs y recursos de IA a la venta, checkout vía Ko-fi.">
+<meta property="og:image" content="https://bloskow.com/assets/og-image.jpg">
+<meta property="og:url" content="https://bloskow.com/shop.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shop — Bloskow AI">
+<meta name="twitter:description" content="Prompt packs y recursos de IA a la venta, checkout vía Ko-fi.">
+<meta name="twitter:image" content="https://bloskow.com/assets/og-image.jpg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><span class="logo-mark"></span>bloskow&nbsp;ai</a>
+    <div class="navright">
+      <div class="navlinks">
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="work.html" data-i18n="nav.work">Work</a>
+        <a href="ai-models.html" class="nav-hot" data-i18n="nav.aimodels">AI Models</a>
+        <a href="prompts.html" data-i18n="nav.prompts">Free Prompts</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="shop.html" data-i18n="nav.shop">Shop</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <span id="lang-en" class="active" onclick="setLang('en')">EN</span>
+        <span id="lang-es" onclick="setLang('es')">ES</span>
+      </div>
+    </div>
+  </div>
+</nav>
+<header class="hero subpage">
+  <div class="wrap">
+    <a href="index.html" class="back-link" data-i18n="back.home">← Back to home</a>
+    <div class="eyebrow" data-i18n="shop.tag">External checkout</div>
+    <h1 data-i18n="shop.title">Shop</h1>
+    <p class="hero-sub" data-i18n="shop.intro">Prompt packs and downloads, checkout handled externally via Ko-fi.</p>
+  </div>
+</header>
+
+<div class="scan"></div>
+<section id="shop">
+  <div class="wrap">
+    <div class="shopgrid">
+      <div class="product">
+        <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:600;">16</div>
+        <h3 data-i18n="pack.title">Prompt Pack — 16 areas</h3>
+        <p data-i18n="pack.desc">A library of ready-to-copy prompts organized by category, with search. Works with ChatGPT, Gemini, Claude and more.</p>
+        <div class="product-foot">
+          <span class="price">US$9.99</span>
+          <a class="buy" href="pack.html" data-i18n="pack.view">View details →</a>
+        </div>
+      </div>
+      <div class="product">
+        <img src="assets/ai-minime.jpg" alt="Twinning with My Mini Me prompt" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line);">
+        <h3>🔥 Twinning with My Mini Me — Prompt</h3>
+        <p data-i18n="product1.desc">Detailed prompt to generate your own photo holding your custom Mini Me / bobblehead. Optimized, high quality, instant download.</p>
+        <div class="product-foot">
+          <span class="price">Ko-fi Shop</span>
+          <a class="buy" href="https://ko-fi.com/s/22573543fd" target="_blank" rel="noopener" data-i18n="buy.now">Buy ↗</a>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-thumb" style="background:linear-gradient(135deg, var(--accent-dim), var(--violet-dim) 55%, var(--blue-dim));"></div>
+        <h3>🎥 AI Camera Movements — Free Prompt Pack</h3>
+        <p data-i18n="product2.desc">A free pack of camera-movement prompts — bullet time, dolly, crane, orbit, tracking shots, and more — to add cinematic motion to your AI-generated videos.</p>
+        <div class="product-foot">
+          <span class="price" data-i18n="free">Free</span>
+          <a class="buy" href="https://ko-fi.com/s/79047f8bd1" target="_blank" rel="noopener" data-i18n="get.free">Download free ↗</a>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-thumb"></div>
+        <h3 data-i18n="product3.title">Character systems</h3>
+        <p data-i18n="product3.desc">Consistent character systems, in development.</p>
+        <div class="product-foot">
+          <span class="price" data-i18n="soon">Coming soon</span>
+          <a class="buy" href="https://ko-fi.com/S3Z6245CAJ/shop" target="_blank" rel="noopener" data-i18n="view.shop">View shop ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="footgrid">
+      <div class="logo"><span class="logo-mark"></span>bloskow&nbsp;ai</div>
+      <div class="footlinks">
+        <a href="https://www.tiktok.com/@bloskow.ai" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@BloskowAI" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://ko-fi.com/bloskowai" target="_blank" rel="noopener">Ko-fi</a>
+        <a href="mailto:hola@bloskow.com">Email</a>
+        <a href="https://wa.me/5493884077051?text=Hola%2C%20vi%20tu%20portfolio%20y%20quiero%20consultarte%20por%20un%20proyecto" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="foot-note" data-i18n="footer.note">© 2026 bloskow ai — design &amp; artificial intelligence</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox(event)">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script src="assets/main.js"></script>
+
+</body>
+</html>

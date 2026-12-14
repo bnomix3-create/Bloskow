@@ -1,7 +1,7 @@
 :root{
-    --bg:#08070A;
-    --bg-raised:#121016;
-    --line:#242028;
+    --bg:#15141B;
+    --bg-raised:#201F29;
+    --line:#2F2D3A;
     --bone:#E8E6DE;
     --bone-dim:#9A9690;
     --accent:#E24E93;        /* fucsia */
@@ -55,7 +55,7 @@
   /* nav */
   nav{
     position:sticky;top:0;z-index:50;
-    background:rgba(14,17,22,0.88);
+    background:rgba(21,20,27,0.88);
     backdrop-filter:blur(10px);
     border-bottom:1px solid var(--line);
   }
@@ -186,7 +186,7 @@
     transition:background .15s;
     overflow:hidden;
   }
-  .card:hover{background:#1A1A24;}
+  .card:hover{background:#292836;}
   .card-img{
     width:100%;aspect-ratio:4/5;object-fit:cover;
     display:block;border-bottom:1px solid var(--line);
@@ -337,7 +337,7 @@
   .pb-opt .t{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--pc);margin-top:6px;word-break:break-word;}
   .pb-opt[aria-pressed="true"]{border-color:var(--pc);background:color-mix(in srgb,var(--pc) 14%,var(--bg-raised));box-shadow:inset 0 0 0 1px var(--pc);}
 
-  .pb-out{position:sticky;bottom:16px;z-index:20;margin-top:40px;background:#16131c;border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:center;box-shadow:0 10px 40px rgba(0,0,0,.55);}
+  .pb-out{position:sticky;bottom:16px;z-index:20;margin-top:40px;background:var(--bg-raised);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:center;box-shadow:0 10px 40px rgba(0,0,0,.55);}
   .pb-out::before{content:'';position:absolute;left:-1px;right:-1px;top:-1px;height:3px;border-radius:12px 12px 0 0;background:var(--grad);}
   .pb-lbl{grid-column:1 / -1;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;display:flex;gap:12px;align-items:baseline;}
   .pb-lbl small{font-family:'JetBrains Mono',monospace;font-weight:400;font-size:11px;color:var(--bone-dim);}
@@ -451,3 +451,19 @@
   .ai-price{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;}
   .price-card .note{font-size:13px;color:var(--bone-dim);margin-bottom:20px;}
   .ai-disc{font-size:12px;color:var(--bone-dim);margin-top:16px;font-family:'JetBrains Mono',monospace;}
+
+  /* ---- fondo: gris oscuro; el pie queda mas oscuro para dar profundidad ---- */
+  footer{background:#0F0E14;border-top:1px solid var(--line);}
+  /* ---- inicio: fila de tarjetas destacadas ---- */
+  .feature-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px;max-width:960px;}
+  .feature-row .feature-card{margin-top:0;max-width:none;}
+  @media (max-width:860px){.feature-row{grid-template-columns:1fr;margin-top:36px;}}
+  /* ---- modelos IA: ejemplos con descripcion ---- */
+  .ai-cap{font-size:13px;color:var(--bone-dim);margin-top:12px;max-width:340px;}
+  .ai-more{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:600;margin:72px 0 24px;padding-top:28px;border-top:1px solid var(--line);}
+  .ai-examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:start;}
+  .ai-ex{scroll-margin-top:90px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
+  .ai-ex h3{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;}
+  .ai-ex p{font-size:14px;color:var(--bone-dim);max-width:340px;}
+  .ai-ex p b{font-weight:700;}
+  .ai-badge{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;background:var(--grad);color:#fff;padding:3px 9px;border-radius:20px;}
